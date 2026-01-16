@@ -1,0 +1,11 @@
+Epoch 1 Summary
+==================================================
+
+Train Loss: 0.4445
+Train Accuracy: 91.29%
+Val Loss: 0.0079
+Val Accuracy: 99.84%
+Learning Rate: 1.00e-04
+Best Val Acc So Far: 99.84%
+Epoch Time: 27425.5s
+Training Speed: 2.2 samples/sec

@@ -1,0 +1,81 @@
+# Application Configuration
+app:
+  name: "Sign Language Recognition System"
+  version: "1.0.0"
+  window_title: "Real-Time ASL Recognition"
+
+# Model Configuration
+model:
+  architecture: "mobilenet_lstm"
+  num_classes: 29  # A-Z + del, nothing, space
+  input_size: [224, 224]
+  lstm_hidden_size: 128
+  lstm_num_layers: 2
+  dropout: 0.3
+  pretrained: true
+
+# Training Configuration
+training:
+  batch_size: 32
+  epochs: 1
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  patience: 10  # Early stopping
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+
+# Data Configuration
+data:
+  dataset_path: "data/raw/asl_dataset"
+  processed_path: "data/processed"
+  models_path: "data/models"
+  augmentation:
+    rotation_range: 15
+    brightness_range: [0.8, 1.2]
+    contrast_range: [0.8, 1.2]
+    horizontal_flip: true
+
+# Inference Configuration
+inference:
+  confidence_threshold: 0.7
+  temporal_window: 5  # frames for smoothing
+  fps_target_gpu: 35
+  fps_target_cpu: 12
+
+# MediaPipe Configuration
+mediapipe:
+  hand_detection_confidence: 0.7
+  hand_tracking_confidence: 0.5
+  max_num_hands: 1
+  face_detection_confidence: 0.5
+
+# Camera Configuration
+camera:
+  default_width: 640
+  default_height: 480
+  camera_id: 0
+
+# UI Configuration
+ui:
+  video_display_width: 640
+  video_display_height: 480
+  show_landmarks: true
+  show_bounding_box: true
+  show_fps: true
+  show_confidence: true
+
+# Text-to-Speech Configuration
+tts:
+  enabled: true
+  rate: 150
+  volume: 0.9
+
+# Device Configuration
+device:
+  use_gpu: true  # Auto-detect if not available
+  
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/app.log"

@@ -1,0 +1,11 @@
+{
+  "epoch": 1,
+  "train_loss": 0.444529662597944,
+  "train_acc": 91.2937815070855,
+  "val_loss": 0.007866901904801089,
+  "val_acc": 99.83908045977012,
+  "learning_rate": 0.0001,
+  "best_val_acc_so_far": 99.83908045977012,
+  "epoch_time_seconds": 27425.468631267548,
+  "avg_samples_per_second": 2.2205272339656417
+}

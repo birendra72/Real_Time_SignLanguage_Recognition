@@ -1,0 +1,28 @@
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+seaborn
+
+# Computer Vision
+opencv-python==4.8.1.78
+mediapipe==0.10.14
+
+# GUI Framework
+PyQt5>=5.15.0
+
+# Data Science
+numpy==1.26.4
+pillow>=10.0.0
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
+
+# Text-to-Speech
+pyttsx3>=2.90
+
+# Utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+
+# Development
+pytest>=7.4.0
